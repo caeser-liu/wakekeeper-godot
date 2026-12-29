@@ -1,0 +1,27 @@
+; Wakekeeper. Godot 4.5.1 standard without .NET. No plugins.
+config_version=5
+
+[application]
+config/name="Wakekeeper - 回潮灯"
+config/version="1.0"
+run/main_scene="res://Main.tscn"
+boot_splash/bg_color=Color(0.03, 0.07, 0.105, 1)
+boot_splash/show_image=false
+config/features=PackedStringArray("4.5", "GL Compatibility")
+
+[display]
+window/size/viewport_width=1280
+window/size/viewport_height=800
+window/size/window_width_override=1280
+window/size/window_height_override=800
+window/stretch/mode="canvas_items"
+window/stretch/aspect="keep"
+window/size/resizable=true
+
+[physics]
+common/physics_ticks_per_second=60
+
+[rendering]
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+environment/defaults/default_clear_color=Color(0.03, 0.07, 0.105, 1)

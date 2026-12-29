@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "tick_hz": 60,
+  "width": 600,
+  "height": 760,
+  "stages": [
+    {
+      "name": "回灯港",
+      "time": 1320
+    },
+    {
+      "name": "雾中礁",
+      "time": 1440
+    },
+    {
+      "name": "白夜之翼",
+      "time": 4200
+    }
+  ],
+  "pilot": {
+    "life": 5,
+    "hit": 4,
+    "graze": 23,
+    "trail_ticks": 120,
+    "cast_radius": 44,
+    "cast_cost": 100,
+    "invulnerability": 100
+  },
+  "boss": {
+    "hp": 2580,
+    "phase2": 1720,
+    "phase3": 860
+  },
+  "patterns": [
+    "fan",
+    "bloom",
+    "spiral",
+    "warning_column"
+  ]
+}

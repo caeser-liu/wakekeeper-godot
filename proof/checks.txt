@@ -1,0 +1,65 @@
+Godot Engine v4.5.1.stable.official.f62fdbde1 - https://godotengine.org
+
+PASS R02 input sheet sample
+PASS R02 diagonal normalized and auto shot
+PASS R02 focus velocity
+PASS R02 north-west clamp
+PASS R02 south-east clamp
+PASS R03 exact graze limit, once
+PASS R03 hit has precedence, single hit and refill
+PASS R03 shield tick 99
+PASS R03 shield expires
+PASS R04 old route and endpoint, far pellets preserved
+PASS R04 held key cannot retrigger
+PASS R04 next edge works
+PASS R04 low charge
+PASS R04 two seconds, 121 endpoints
+PASS R05 warning before beam
+PASS R05 beam on tick 72
+PASS R05 cast leaves beam
+PASS R05 live lasts through tick 87
+PASS R05 gone on tick 88
+PASS R05 slow retreat viable
+PASS R06 18th drop restores a light
+PASS R06 overflow reward
+PASS R07 first channel transition
+PASS R07 second channel transition
+PASS R07 timed loss at boss limit
+NO_KEYS {"boss":2580,"casts":0,"caught":0,"defeated":49,"frames":2015,"grazes":6,"hits":7,"lanterns":69,"life":0,"peak":116,"phase":0,"point_x":30000,"point_y":64800,"practice":false,"reason":"hull","score":23485,"sector":1,"sector_frame":695,"shots":1008,"spawned":332,"status":2}
+PASS R03 idle loses in normal mode
+PASS R04 stationary activation
+PASS R08 settled game ignores input
+PRACTICE {"boss":0,"casts":29,"caught":90,"defeated":72,"frames":5356,"grazes":39,"hits":21,"lanterns":116,"life":5,"peak":140,"phase":2,"point_x":18430,"point_y":64800,"practice":true,"reason":"clear","score":57846,"sector":2,"sector_frame":2596,"shots":2679,"spawned":1941,"status":1}
+PASS R09 practice counts damage without spending lights
+DEMO {"boss":0,"casts":9,"caught":45,"defeated":72,"frames":5231,"grazes":35,"hits":0,"lanterns":116,"life":5,"peak":140,"phase":2,"point_x":16558,"point_y":55651,"practice":false,"reason":"clear","score":71300,"sector":2,"sector_frame":2471,"shots":2616,"spawned":1805,"status":1}
+PASS R09 demo data is valid and finishes
+PILOT 0 {"boss":0,"casts":9,"caught":45,"defeated":72,"frames":5231,"grazes":35,"hits":0,"lanterns":116,"life":5,"peak":140,"phase":2,"point_x":16558,"point_y":55651,"practice":false,"reason":"clear","score":71300,"sector":2,"sector_frame":2471,"shots":2616,"spawned":1805,"status":1} phase=[[3598, 1, 1718], [4416, 2, 860]]
+PASS R07 three boss sections / 0
+PASS R07 asset and danger coverage / 0
+PASS R08 clear from frame zero / 0
+PASS R09 input tape reproduces result / 0
+PASS R09 baseline tape / local build
+PILOT 1 {"boss":0,"casts":10,"caught":54,"defeated":72,"frames":5245,"grazes":37,"hits":0,"lanterns":116,"life":5,"peak":140,"phase":2,"point_x":19783,"point_y":57633,"practice":false,"reason":"clear","score":71968,"sector":2,"sector_frame":2485,"shots":2625,"spawned":1909,"status":1} phase=[[3597, 1, 1720], [4420, 2, 858]]
+PASS R07 three boss sections / 1
+PASS R07 asset and danger coverage / 1
+PASS R08 clear from frame zero / 1
+PASS R09 input tape reproduces result / 1
+PILOT 2 {"boss":0,"casts":10,"caught":50,"defeated":72,"frames":5230,"grazes":37,"hits":0,"lanterns":116,"life":5,"peak":140,"phase":2,"point_x":16124,"point_y":56114,"practice":false,"reason":"clear","score":71679,"sector":2,"sector_frame":2470,"shots":2616,"spawned":1974,"status":1} phase=[[3598, 1, 1718], [4415, 2, 859]]
+PASS R07 three boss sections / 2
+PASS R07 asset and danger coverage / 2
+PASS R08 clear from frame zero / 2
+PASS R09 input tape reproduces result / 2
+PASS R01 guide
+PASS R01 click training
+PASS R10 mute
+PASS R08 pause freezes replay clock
+PASS R08 resume
+PASS R08 loss of window focus
+PASS R08 restart clean
+PASS R09 empty last tape starts demonstration
+PASS R08 settled best
+PASS R09 last run replay ignores live keys
+PASS R09 practice excluded from best
+PASS R10 audio transients
+PASS R10 no active voices after mute
+RESULT 56 pass / 0 fail

@@ -1,0 +1,14 @@
+回潮灯 · B2 / 06031 · 素材与代码来源清单
+
+一　题目、输入与文字
+brief 的三轮需求、materials 中的参数和输入表、评分和开发记录均为本题新拟。人物、航路、作战内容及顾客需求系虚构，不包含客户内部数据。
+
+二　代码、视听与测试
+starter、reference 内 GDScript、项目与场景文件专为本题编写。图形用点线、渐变、曲线及几何形绘制，未使用外部图片、角色、商标、地图、贴图、游戏关卡或第三方素材包。音效由 sound.gd 直接合成短脉冲与滤波噪声，不附采样库或歌曲。demo.gd 的按键数据取自本项目 pilot.gd 操作模拟器的实际走局。proof 下截图、测试记录均取自本题运行。无付费插件、二进制模块、外部模型权重或生产账号。
+
+三　允许用途
+就供方对交付材料依法享有并可授予的权利，委托方及其终端客户可复制、保存、清洗、标注、拆分、改写、加工、再创作并用于人工智能模型训练和评测、内部验证及商业应用，包括为这些用途制作和使用衍生数据。无额外的逐次使用费用。此许可不声称对通用玩法、数学原理、引擎或系统字体拥有排他权。不限制适用的强制性法律规定。
+
+四　独立环境
+Godot Engine 4.5.1 Standard，MIT License。官方归档 https://godotengine.org/download/archive/4.5.1-stable/ ，版权与许可 https://godotengine.org/license/ ，第三方说明 https://godotengine.org/license/#third-party-notices 。本包不含引擎、导出模板或其库文件。重新打包引擎发行运行版时应另附相应许可及第三方声明。
+使用系统字体，只交付文字和已光栅化的画面。复测主机中文使用 Noto Sans CJK SC 及 Noto Serif CJK SC，由系统提供，字体项目 https://github.com/notofonts/noto-cjk ，采用 SIL Open Font License 1.1。未分发字体文件。Windows、macOS 按本机已有字体回退。
